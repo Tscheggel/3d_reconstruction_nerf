@@ -1,6 +1,4 @@
-# BA Honta-Jekel
-
-## Name
+# Name
 3D-Reconstruction of isolated Objects using Neural Radiance Fields 
 
 ## Installation
